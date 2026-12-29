@@ -1,0 +1,21 @@
+Invalid station: D
+Out of range: B 75
+Invalid station: a
+Out of range: C -60
+Invalid station: X
+===== Weather Report =====
+Valid readings: 4
+Rejected readings: 5
+Total: 74
+Mean: 18
+Min: 5
+Max: 37
+Range: 32
+Station A: count=2 total=15
+Station B: count=1 total=22
+Station C: count=1 total=37
+Distribution:
+Cold: 0
+Mild: 2 **
+Warm: 1 *
+Hot: 1 *

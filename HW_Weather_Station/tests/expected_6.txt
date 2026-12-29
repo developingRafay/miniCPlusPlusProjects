@@ -1,0 +1,18 @@
+Out of range: C -51
+Out of range: A 61
+===== Weather Report =====
+Valid readings: 7
+Rejected readings: 2
+Total: 118
+Mean: 16
+Min: -50
+Max: 60
+Range: 110
+Station A: count=2 total=-30
+Station B: count=3 total=114
+Station C: count=2 total=34
+Distribution:
+Cold: 1 *
+Mild: 2 **
+Warm: 2 **
+Hot: 2 **

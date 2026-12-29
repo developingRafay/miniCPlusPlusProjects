@@ -1,0 +1,6 @@
+Invalid station: D
+Out of range: B 99
+Invalid station: E
+===== Weather Report =====
+No valid readings.
+Rejected readings: 3

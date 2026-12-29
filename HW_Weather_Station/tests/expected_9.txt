@@ -1,0 +1,16 @@
+===== Weather Report =====
+Valid readings: 5
+Rejected readings: 0
+Total: -74
+Mean: -14
+Min: -30
+Max: -3
+Range: 27
+Station A: count=3 total=-45
+Station B: count=2 total=-29
+Station C: no readings
+Distribution:
+Cold: 5 *****
+Mild: 0
+Warm: 0
+Hot: 0

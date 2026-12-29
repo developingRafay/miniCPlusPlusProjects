@@ -1,0 +1,17 @@
+Quit received.
+===== Weather Report =====
+Valid readings: 3
+Rejected readings: 0
+Total: 60
+Mean: 20
+Min: 10
+Max: 30
+Range: 20
+Station A: count=1 total=10
+Station B: count=1 total=20
+Station C: count=1 total=30
+Distribution:
+Cold: 0
+Mild: 1 *
+Warm: 2 **
+Hot: 0
